@@ -1,31 +1,15 @@
 <div align="center">
 
-# Hi, I'm Dandi Azaidane 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
+  <img src="./assets/hero-banner-dark.svg" alt="Dandi Azaidane — Full-Stack Web Developer, UI/UX Designer, AI/ML &amp; Mobile Developer" width="100%" />
+</picture>
 
-<sub>Halo, saya Dandi Azaidane — Surabaya, Indonesia</sub>
-
-<p>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;UI%2FUX+Designer+%26+Frontend+Engineer;AI%2FML+%26+Mobile+Development+Enthusiast;Informatics+Student+%40+UPN+%22Veteran%22+Jawa+Timur" alt="Typing SVG" />
-  </a>
-</p>
+<br/>
 
 <p>
-  <a href="https://my-portofolio-one-sable.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/dandiazaidane" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dandiazaidanekerja22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/dandz22" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>
-  <a href="https://www.tiktok.com/@dandaz22" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-0F172A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
+<a href="https://my-portofolio-one-sable.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/dandiazaidane" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:dandiazaidanekerja22@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;<a href="https://www.instagram.com/dandz22" target="_blank"><img src="https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>&nbsp;<a href="https://www.tiktok.com/@dandaz22" target="_blank"><img src="https://img.shields.io/badge/TikTok-0F172A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 </div>

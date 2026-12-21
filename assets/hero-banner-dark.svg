@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Dandi Azaidane — Full-Stack Web Developer, UI/UX Designer, AI/ML &amp; Mobile Developer">
+  <title>Dandi Azaidane — GitHub Profile Banner (Dark)</title>
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="20" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="52%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleShimmer" x1="-100%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="30%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animate attributeName="x1" values="-600;1200" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="600;2400" dur="5.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.58" />
+    </linearGradient>
+
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.10" />
+    </linearGradient>
+
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.14" />
+    </linearGradient>
+
+    <pattern id="dotGrid" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.12" />
+    </pattern>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "Fira Code", Menlo, Monaco, Consolas, monospace;
+    }
+
+    .orb-1 {
+      animation: drift1 11s ease-in-out infinite;
+    }
+    .orb-2 {
+      animation: drift2 13s ease-in-out infinite;
+    }
+    .orb-3 {
+      animation: drift3 9.5s ease-in-out infinite;
+    }
+
+    @keyframes drift1 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(28px, 18px); }
+    }
+    @keyframes drift2 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-26px, -16px); }
+    }
+    @keyframes drift3 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -14px); }
+    }
+
+    .sweep {
+      animation: sweepAcross 9s ease-in-out infinite;
+    }
+    @keyframes sweepAcross {
+      0% { transform: translateX(-480px) skewX(-20deg); opacity: 0; }
+      18% { opacity: 1; }
+      55% { transform: translateX(1480px) skewX(-20deg); opacity: 0.9; }
+      100% { transform: translateX(1480px) skewX(-20deg); opacity: 0; }
+    }
+
+    .star {
+      animation: twinkle 3.6s ease-in-out infinite;
+    }
+    .s2 { animation-duration: 2.8s; animation-delay: -0.9s; }
+    .s3 { animation-duration: 4.4s; animation-delay: -1.8s; }
+    .s4 { animation-duration: 3.1s; animation-delay: -2.4s; }
+    .s5 { animation-duration: 4.8s; animation-delay: -0.5s; }
+    .s6 { animation-duration: 3.5s; animation-delay: -1.2s; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.95; }
+    }
+
+    .float-card {
+      animation: floatY 6s ease-in-out infinite;
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .code-line {
+      animation: breathe 3.4s ease-in-out infinite;
+    }
+    .cl2 { animation-delay: -0.8s; }
+    .cl3 { animation-delay: -1.6s; }
+    .cl4 { animation-delay: -2.2s; }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+
+    .dash-flow {
+      stroke-dasharray: 6 6;
+      animation: dashMove 2.2s linear infinite;
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -24; }
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ringPulse 2.1s ease-out infinite;
+    }
+    @keyframes ringPulse {
+      0% { transform: scale(1); opacity: 0.75; }
+      80% { transform: scale(2.8); opacity: 0; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+
+    .core-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: coreBeat 2.8s ease-in-out infinite;
+    }
+    @keyframes coreBeat {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.22); opacity: 1; }
+    }
+
+    .role {
+      animation: cycleRole 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      opacity: 0;
+    }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: -9s; }
+    .r3 { animation-delay: -6s; }
+    .r4 { animation-delay: -3s; }
+    @keyframes cycleRole {
+      0% { opacity: 1; transform: translateY(0px); }
+      20% { opacity: 1; transform: translateY(0px); }
+      24% { opacity: 0; transform: translateY(-7px); }
+      95% { opacity: 0; transform: translateY(7px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+
+    .wave-1 {
+      animation: slideWave 14s linear infinite;
+    }
+    .wave-2 {
+      animation: slideWave 20s linear infinite;
+    }
+    @keyframes slideWave {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-1200px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb-1, .orb-2, .orb-3, .sweep, .star, .float-card,
+      .code-line, .dash-flow, .pulse-ring, .core-pulse,
+      .wave-1, .wave-2 {
+        animation: none !important;
+      }
+      .role { animation: none !important; opacity: 0 !important; }
+      .r1 { opacity: 1 !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#dotGrid)" />
+
+    <!-- Ambient Drifting Nebula Orbs -->
+    <circle class="orb-1" cx="240" cy="80" r="240" fill="url(#orbCyan)" />
+    <circle class="orb-2" cx="980" cy="230" r="260" fill="url(#orbIndigo)" />
+    <circle class="orb-3" cx="620" cy="120" r="190" fill="url(#orbTeal)" />
+
+    <!-- Subtle Diagonal Shimmer Sweep -->
+    <rect class="sweep" x="0" y="-40" width="320" height="400" fill="url(#sweepGrad)" />
+
+    <!-- Twinkling Starfield -->
+    <g>
+      <circle class="star" cx="120" cy="48" r="1.6" fill="#E0F2FE" />
+      <circle class="star s2" cx="290" cy="36" r="1.2" fill="#7DD3FC" />
+      <circle class="star s3" cx="356" cy="212" r="1.4" fill="#A5B4FC" />
+      <circle class="star s4" cx="238" cy="242" r="1.1" fill="#E0F2FE" />
+      <circle class="star s5" cx="468" cy="28" r="1.5" fill="#7DD3FC" />
+      <circle class="star s6" cx="764" cy="32" r="1.3" fill="#E0F2FE" />
+      <circle class="star s2" cx="892" cy="64" r="1.7" fill="#A5B4FC" />
+      <circle class="star s3" cx="932" cy="196" r="1.3" fill="#7DD3FC" />
+      <circle class="star s4" cx="1142" cy="54" r="1.5" fill="#E0F2FE" />
+      <circle class="star s5" cx="836" cy="252" r="1.2" fill="#7DD3FC" />
+      <circle class="star s6" cx="82" cy="246" r="1.3" fill="#A5B4FC" />
+      <circle class="star" cx="1116" cy="242" r="1.4" fill="#E0F2FE" />
+    </g>
+
+    <!-- Connector Lines -->
+    <path class="dash-flow" d="M208,145 C255,145 270,126 320,126" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5" />
+    <path class="dash-flow" d="M880,126 C935,126 960,146 1010,146" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5" />
+
+    <!-- Left Floating Glass Code Card -->
+    <g class="float-card">
+      <rect x="56" y="84" width="152" height="122" rx="14" fill="url(#glassCard)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" />
+      <circle cx="76" cy="103" r="4" fill="#F87171" fill-opacity="0.85" />
+      <circle cx="90" cy="103" r="4" fill="#FBBF24" fill-opacity="0.85" />
+      <circle cx="104" cy="103" r="4" fill="#34D399" fill-opacity="0.85" />
+      <line x1="68" y1="117" x2="196" y2="117" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
+      <rect class="code-line" x="72" y="130" width="54" height="6" rx="3" fill="#38BDF8" />
+      <rect class="code-line cl2" x="132" y="130" width="44" height="6" rx="3" fill="#818CF8" />
+      <rect class="code-line cl2" x="84" y="146" width="82" height="6" rx="3" fill="#94A3B8" />
+      <rect class="code-line cl3" x="84" y="162" width="46" height="6" rx="3" fill="#2DD4BF" />
+      <rect class="code-line cl4" x="136" y="162" width="38" height="6" rx="3" fill="#38BDF8" />
+      <text x="132" y="191" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7DD3FC">&lt;/&gt; Zxzidan</text>
+    </g>
+
+    <!-- Right Rotating Orbital Constellation -->
+    <g>
+      <circle cx="1068" cy="146" r="78" fill="none" stroke="#6366F1" stroke-opacity="0.14" stroke-width="1" />
+      <g>
+        <circle cx="1068" cy="146" r="58" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="7 7" />
+        <circle cx="1126" cy="146" r="5" fill="#38BDF8" filter="url(#softGlow)" />
+        <circle cx="1010" cy="146" r="3.2" fill="#2DD4BF" />
+        <animateTransform attributeName="transform" type="rotate" from="0 1068 146" to="360 1068 146" dur="26s" repeatCount="indefinite" />
+      </g>
+      <g>
+        <circle cx="1068" cy="146" r="36" fill="none" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="4 6" />
+        <circle cx="1068" cy="110" r="4" fill="#818CF8" filter="url(#softGlow)" />
+        <circle cx="1068" cy="182" r="2.8" fill="#7DD3FC" />
+        <animateTransform attributeName="transform" type="rotate" from="360 1068 146" to="0 1068 146" dur="18s" repeatCount="indefinite" />
+      </g>
+      <circle cx="1068" cy="146" r="16" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4" />
+      <circle class="core-pulse" cx="1068" cy="146" r="6" fill="#38BDF8" filter="url(#softGlow)" />
+    </g>
+
+    <!-- Center Status Pill -->
+    <g>
+      <rect x="390" y="38" width="420" height="30" rx="15" fill="#0F172A" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1" />
+      <circle class="pulse-ring" cx="417" cy="53" r="4.5" fill="#10B981" />
+      <circle cx="417" cy="53" r="4.2" fill="#34D399" />
+      <text x="612" y="57.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#CBD5E1">OPEN TO COLLABORATION · SURABAYA, ID</text>
+    </g>
+
+    <!-- Hero Title with Animated Shimmer -->
+    <text x="600" y="138" text-anchor="middle" class="sans" font-size="58" font-weight="800" letter-spacing="-1" fill="url(#titleShimmer)">Dandi Azaidane</text>
+
+    <!-- Bilingual Greeting Subtitle -->
+    <text x="600" y="176" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#94A3B8">Hi, I&apos;m Dandi · Halo, saya Dandi — UPN &quot;Veteran&quot; Jawa Timur</text>
+
+    <!-- Animated Role Switcher Pill -->
+    <g>
+      <rect x="340" y="200" width="520" height="42" rx="21" fill="#1E293B" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.1" />
+      <text x="600" y="226" text-anchor="middle" class="mono role r1" font-size="14.5" font-weight="600" fill="#7DD3FC">&gt; Full-Stack Web Developer · Laravel &amp; React</text>
+      <text x="600" y="226" text-anchor="middle" class="mono role r2" font-size="14.5" font-weight="600" fill="#A5B4FC">&gt; UI/UX Designer &amp; Modern Frontend Engineer</text>
+      <text x="600" y="226" text-anchor="middle" class="mono role r3" font-size="14.5" font-weight="600" fill="#5EEAD4">&gt; AI/ML &amp; Geospatial Civic-Tech Builder</text>
+      <text x="600" y="226" text-anchor="middle" class="mono role r4" font-size="14.5" font-weight="600" fill="#38BDF8">&gt; Cross-Platform Mobile Developer · Flutter</text>
+    </g>
+
+    <!-- Seamless Bottom Flowing Sine Waves -->
+    <g class="wave-2">
+      <path d="M0,282 C200,260 400,304 600,282 C800,260 1000,304 1200,282 C1400,260 1600,304 1800,282 C2000,260 2200,304 2400,282 L2400,320 L0,320 Z" fill="url(#waveBack)" />
+    </g>
+    <g class="wave-1">
+      <path d="M0,294 C150,312 450,276 600,294 C750,312 1050,276 1200,294 C1350,312 1650,276 1800,294 C1950,312 2250,276 2400,294 L2400,320 L0,320 Z" fill="url(#waveFront)" />
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.5" />
+</svg>
